@@ -1,0 +1,31 @@
+# --- Secrets & local config (NEVER commit) ---
+includes/config.local.php
+.env
+.env.*
+
+# --- OS / editor noise ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+
+# --- Logs, archives, backups ---
+*.log
+*.zip
+*.bak
+*.tmp
+
+# --- Dependencies (if you ever add them) ---
+/vendor/
+/node_modules/
+
+# --- Images: the repo ships WITHOUT photos (see docs/IMAGES.md) ---
+# Only the placeholder and the empty uploads/ folder are tracked, so photos you add
+# locally (banners, product images, admin uploads) can never be committed by accident.
+assets/images/*
+!assets/images/placeholder.jpg
+!assets/images/uploads/
+assets/images/uploads/*
+!assets/images/uploads/.gitkeep

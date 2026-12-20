@@ -1,0 +1,18 @@
+# Normalise line endings (XAMPP on Windows <-> GitHub)
+* text=auto eol=lf
+*.php  text eol=lf
+*.js   text eol=lf
+*.css  text eol=lf
+*.sql  text eol=lf
+*.md   text eol=lf
+
+# Binary assets
+*.jpg  binary
+*.jpeg binary
+*.png  binary
+*.webp binary
+*.avif binary
+*.gif  binary
+
+# Keep GitHub's language bar honest (PHP / JS / CSS), not SQL dump
+database/*.sql linguist-detectable=false
